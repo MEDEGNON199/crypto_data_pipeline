@@ -1,0 +1,50 @@
+2026-01-04 18:15:57,690 - INFO - Appel API crypto
+2026-01-04 18:15:58,973 - INFO - Statut API : 200
+2026-01-04 18:15:58,987 - INFO - Transformation des données
+2026-01-04 18:15:58,988 - INFO - Donnée transformée : {'crypto': 'bitcoin', 'price_usd': 91331, 'date': datetime.datetime(2026, 1, 4, 18, 15, 58, 988614)}
+2026-01-04 18:15:58,995 - INFO - Insertion en base PostgreSQL
+2026-01-04 18:15:58,995 - INFO - Insertion réussie
+2026-01-04 18:18:29,436 - INFO - Démarrage du pipeline
+2026-01-04 18:18:29,437 - INFO -  Extraction des données
+2026-01-04 18:18:29,437 - INFO - Appel API crypto
+2026-01-04 18:18:30,600 - INFO - Statut API : 200
+2026-01-04 18:18:30,602 - INFO -  Transformation des données
+2026-01-04 18:18:30,603 - INFO - Transformation des données
+2026-01-04 18:18:30,604 - INFO - Donnée transformée : {'crypto': 'bitcoin', 'price_usd': 91298, 'date': datetime.datetime(2026, 1, 4, 18, 18, 30, 604087)}
+2026-01-04 18:18:30,604 - INFO -  Chargement en base
+2026-01-04 18:18:30,605 - INFO - Insertion en base PostgreSQL
+2026-01-04 18:18:30,606 - INFO - Insertion réussie
+2026-01-04 18:18:30,606 - INFO -  Pipeline terminé avec succès
+2026-01-06 20:18:27,151 - INFO - Appel API CoinGecko
+2026-01-06 20:18:28,951 - INFO - Données API reçues avec succès
+2026-01-06 20:18:28,959 - INFO - Démarrage du pipeline
+2026-01-06 20:18:28,959 - INFO -  Extraction des données
+2026-01-06 20:18:28,960 - INFO - Appel API CoinGecko
+2026-01-06 20:18:30,665 - INFO - Données API reçues avec succès
+2026-01-06 20:18:30,672 - INFO -  Transformation des données
+2026-01-06 20:18:30,673 - INFO - Transformation des données
+2026-01-06 20:18:30,674 - INFO - Donnée transformée : {'crypto': 'bitcoin', 'price_usd': 92146, 'date': datetime.datetime(2026, 1, 6, 20, 18, 30, 673929)}
+2026-01-06 20:18:30,675 - INFO -  Chargement en base
+2026-01-06 20:18:30,677 - INFO - Insertion en base PostgreSQL
+2026-01-06 20:18:30,678 - INFO - Insertion réussie
+2026-01-06 20:18:30,680 - INFO -  Pipeline terminé avec succès
+2026-01-06 20:30:36,772 - INFO - Appel API CoinGecko
+2026-01-06 20:30:38,435 - INFO - Données API reçues avec succès
+2026-01-06 20:30:38,445 - INFO - Démarrage du pipeline
+2026-01-06 20:30:38,446 - INFO -  Extraction des données
+2026-01-06 20:30:38,449 - INFO - Appel API CoinGecko
+2026-01-06 20:30:40,060 - INFO - Données API reçues avec succès
+2026-01-06 20:30:40,066 - INFO -  Transformation des données
+2026-01-06 20:30:40,067 - INFO - Transformation des données
+2026-01-06 20:30:40,068 - INFO - Donnée transformée : {'crypto': 'bitcoin', 'price_usd': 92219, 'date': datetime.datetime(2026, 1, 6, 20, 30, 40, 68027)}
+2026-01-06 20:30:40,069 - INFO -  Chargement en base
+2026-01-06 20:30:40,070 - ERROR -  Erreur dans le pipeline : name 'load_db' is not defined
+2026-01-06 20:36:06,152 - INFO - Démarrage du pipeline
+2026-01-06 20:36:06,155 - INFO -  Extraction des données
+2026-01-06 20:36:06,155 - INFO - Appel API CoinGecko
+2026-01-06 20:36:07,845 - INFO - Données API reçues avec succès
+2026-01-06 20:36:07,848 - INFO -  Transformation des données
+2026-01-06 20:36:07,849 - INFO - Transformation des données
+2026-01-06 20:36:07,849 - INFO - Donnée transformée : {'crypto': 'bitcoin', 'price_usd': 92187, 'date': datetime.datetime(2026, 1, 6, 20, 36, 7, 849579)}
+2026-01-06 20:36:07,850 - INFO -  Chargement en base
+2026-01-06 20:36:08,154 - INFO -  Pipeline terminé avec succès
